@@ -26,7 +26,9 @@ tags:
 
 **I bought a vulnerable Movistar O2 HGU, built a lab around it, and pointed a bunch of AI agents at it. Result: remote code execution as root over the air. No WiFi password, no WPS PIN, no button pressed.**
 
-I did not find the bug. [WPSplinter](https://qkaiser.github.io/broadcom-wps/) is Quentin Kaiser's research (Hexacon 2026). I wanted to see if AI agents could turn Quentin's research into an exploit for this router.
+As a bonus, during the research I also discovered a previously undisclosed command injection vulnerability in the router, which I've already reported.
+
+I did not find the WPSplinter bug. [WPSplinter](https://qkaiser.github.io/broadcom-wps/) is Quentin Kaiser's research (Hexacon 2026). I wanted to see if AI agents could turn Quentin's research into an exploit for this router.
 
 Short answer: yes. But it took more lab work than prompting.
 
