@@ -7,7 +7,7 @@ tags: [rfi, lfi, file inclusion, old]
 ---
 
 
-![Bender LFI RFI](img/bender_applause.png)
+![Bender LFI RFI](/img/bender_applause.png)
 
 RFI (Remote File Inclusion) y LFI (Local File Inclusion) son de las vulnerabilidades más altas que nos podemos encontrar en un aplicativo, esto supone poder ejecutar en la aplicación código externo a la misma, ya sea habiendo conseguido subir un fichero malicioso a la misma (LFI) o ejecutando código malicioso en la aplicación alojado en otro servidor (RFI). A continuación no trataremos de enseñar a localizar este tipo de vulnerabilidades, sino de una vez encontradas poder explotarlas de la forma más eficiente posible.
 
